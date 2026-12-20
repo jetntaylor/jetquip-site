@@ -1,0 +1,9 @@
+{
+  "name": "Nibbles & Naps",
+  "short_name": "Nibbles & Naps",
+  "start_url": "members.html",
+  "display": "standalone",
+  "background_color": "#fff7ec",
+  "theme_color": "#fff7ec",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

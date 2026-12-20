@@ -1,259 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wren Harbor Letters</title>
-<meta name="description" content="Wren Harbor Letters: real printed letters from a 1958 Maine fishing town. A cozy mystery written to her by name, every two weeks.">
-<link rel="icon" href="./favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#08110f">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Wren Harbor Letters">
-<meta property="og:description" content="Wren Harbor Letters: real printed letters from a 1958 Maine fishing town. A cozy mystery written to her by name, every two weeks.">
-<meta property="og:url" content="https://jetquip.com/">
-<meta property="og:image" content="https://jetquip.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="./fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./site.css">
-<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nibbles &amp; Naps: your puppy's 90-day plan</title>
+<meta name="description" content="Take a 2-minute quiz and get a personal 90-day plan for potty training, biting, crate time and sleep. Short daily lessons with reward-based training.">
+<meta name="theme-color" content="#fff7ec">
+<meta property="og:title" content="Nibbles & Naps: your puppy's 90-day plan">
+<meta property="og:description" content="A 2-minute quiz, then a personal plan for potty training, biting, crate time and sleep.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
 </head>
 <body>
-<header class="nav"><div class="container"><a class="wordmark" href="#top">Wren Harbor Letters</a><a class="cta" href="#start">Give Season 1</a></div></header>
-<main id="top">
-
-<!-- 1 · the 3D lighthouse -->
-<div class="track track--3d" id="track3d">
-  <div class="stage stage--3d" id="stage3d">
-    <canvas id="c3d" aria-hidden="true"></canvas>
-    <div class="pin" data-pin="lamp" aria-hidden="true">Gannet Point Light</div>
-    <div class="pin" data-pin="rocks" aria-hidden="true">The rocks below the light</div>
-    <div class="pin" data-pin="cottage" aria-hidden="true">Clementine’s cottage</div>
-    <section class="chap on" data-c="0">
-      <h1>Real letters. A real mystery. Written to her by name.</h1>
-      <p class="lead">A gift for the woman who still runs to the mailbox.</p>
-      <div class="row"><a class="btn" href="#start">Give Season 1</a><a class="btn btn--ghost" href="#start">Or start your own</a></div>
-      <a class="skip" href="#read">Skip to Letter 1</a>
-    </section>
-    <section class="chap" data-c="1"><h2>A letter every two weeks, from 1958.</h2><p>Every two weeks a letter arrives from a 1958 Maine fishing town, and she’s the one who has to work out what happened at the lighthouse.</p><p class="note">$9.99 a month, about $5 a letter. Never auto-renews, with a 30-day guarantee.</p></section>
-    <section class="chap" data-c="2"><h2>The light has been dark since 1951.</h2><p>Last Tuesday, around midnight, the lamp was lit. By morning it was dark again, and the door was padlocked.</p></section>
-    <section class="chap" data-c="3"><h2>The doctor says she fell at dawn.</h2><p>Silas says he was out hauling traps. Look at when the water covered the rocks. Then remember her coat was dry.</p></section>
-    <section class="chap" data-c="4"><h2>The cottage on Gannet Point is hers now.</h2><p>Along with Admiral, the cat, who is sulking on the post office counter. Her first letter is waiting.</p><div class="row"><a class="btn" href="#letter">Open Letter 1</a></div></section>
-    <div class="prog" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
-    <p class="scroll-hint" aria-hidden="true">Scroll to walk the point</p>
+<div class="wrap">
+  <div class="top">
+    <button class="back" id="back" hidden aria-label="Go back">← Back</button>
+    <a class="brand" href="./">Nibbles <span>&amp;</span> Naps</a>
+    <span style="min-width:44px"></span>
   </div>
+  <div class="bar" id="barWrap" hidden><i id="bar"></i></div>
+  <div id="pupSlot"></div>
+  <main id="app" aria-live="polite"></main>
+  <footer>
+    Reward-based puppy training · <a href="terms.html">Terms &amp; cancellation</a>
+  </footer>
 </div>
-
-<!-- 2 · the envelope -->
-<div class="track track--env" id="letter">
-  <div class="stage stage--env">
-    <div class="giant" aria-hidden="true"><span>Wren</span><span>Harbor</span></div>
-    <div class="env-copy"><h2>Read your first letter</h2><p>Scroll to break the seal.</p></div>
-    <div class="env" role="img" aria-label="An envelope from Wren Harbor, Maine, sealed in red wax. Scrolling opens it and Letter 1 slides out.">
-      <div class="env-back"></div>
-      <article class="env-letter paper" aria-hidden="true">
-        <div class="lh">Wren Harbor Post Office <span>October 30, 1958</span></div>
-        <p class="dear">Dear <mark data-n>Margaret</mark>,</p>
-        <p>The morning they found your great-aunt Clementine at the foot of the lighthouse stairs, her cat was locked inside the lighthouse. That door only latches from the outside.</p>
-        <p>I thought you ought to hear that from someone who doesn’t believe she slipped.</p>
-      </article>
-      <div class="env-pocket"></div>
-      <p class="env-addr"><span data-n>Margaret</span><small>first class, from Wren Harbor, Maine</small></p>
-      <div class="env-stamp" aria-hidden="true">Gannet<br>Point</div>
-      <div class="env-flap"></div>
-      <div class="env-seal" aria-hidden="true"><i>W</i><i>W</i></div>
-    </div>
-    <p class="env-hint" aria-hidden="true">Keep scrolling</p>
-    <div class="env-final" id="envFinal">
-      <div class="field"><label for="fn0">Type her first name</label><input id="fn0" class="name-in" value="Margaret" maxlength="24" autocomplete="off" tabindex="-1"></div>
-      <a class="btn" href="#read" tabindex="-1">Read the whole letter</a>
-    </div>
-  </div>
-</div>
-
-<!-- read Letter 1 -->
-<section class="band" id="read"><div class="container read">
-  <div class="fields">
-    <h2>Letter 1, for her</h2>
-    <p class="note">Type a name and hometown to see how Letter 1 reads for you, or for the person you’re gifting it to. Highlighted words change for every reader.</p>
-    <div class="field"><label for="fn">First name</label><input id="fn" class="name-in" value="Margaret" maxlength="24" autocomplete="given-name"></div>
-    <div class="field"><label for="ct">Hometown</label><input id="ct" value="Asheville" maxlength="28" autocomplete="address-level2"></div>
-  </div>
-  <div>
-    <article class="sheet paper" id="sheet" aria-label="Letter 1">
-      <div class="lh">Wren Harbor Post Office <span>Wren Harbor, Maine</span></div>
-      <p class="d">October 30, 1958</p>
-      <p>Dear <mark data-n>Margaret</mark>,</p>
-      <p>The morning they found your great-aunt Clementine at the foot of the lighthouse stairs, her cat was locked inside the lighthouse. That door only latches from the outside. I thought you ought to hear that from someone who doesn’t believe she slipped.</p>
-      <p>I’m Hattie Pell. I’ve run the Wren Harbor post office for twenty-two years, which means I know everyone in this town and most of what they’d rather I didn’t. I’m so sorry for your loss. The lawyer in Portland will have written you the dry version, so here is the true one. Clem was the finest woman on this coast and the worst cook, and she’d have laughed at me for saying both in one breath.</p>
-      <p>Dr. Kettering signed the certificate in that green ink of his and wrote that she slipped in the dark, around six on the fourteenth. Everyone says she slipped. But that cat, Admiral, a gray brute the size of a bread box, never set paw in that lighthouse unless Clem carried him. I’m not saying anything. I’m a postmistress, not a policeman.</p>
-      <div class="rest" id="rest" hidden>
-      <p>The cottage on Gannet Point is yours now, along with Admiral, who is sulking on my counter as I write. Silas Crane at the harbor office will tell you the roof leaks and offer to take the place off your hands. Don’t answer him until you’ve heard from me again.</p>
-      <p>Two more things, and then I’ll let you get back to your life in <mark data-c>Asheville</mark>.</p>
-      <p>First, the lighthouse has been dark since the wreck of the Mary Agnes in fifty-one. Last Tuesday, around midnight, the lamp was lit. Half the town saw it. By morning it was dark again, and the door was padlocked.</p>
-      <p>Second, Clem left a parcel here, wrapped in brown paper and addressed to you in her own hand. On the back she wrote: “Not to be opened until <mark data-n>Margaret</mark> says so.” I have not opened it. I have held it up to the window twice, which is not the same thing. Only Clem and I knew it was here, and I mean to keep it that way.</p>
-      <p>With sympathy and a good deal of curiosity,</p>
-      <p class="sig">Hattie Pell</p>
-      <p>Postmistress</p>
-      <p>P.S. Clem gave me a sealed letter for you back in September, “in case anything should happen.” I’ll post it with my next. I never thought I’d have to.</p>
-      </div>
-    </article>
-    <button class="more" id="more" type="button" aria-controls="rest" aria-expanded="false">Read the whole letter</button>
-  </div>
-</div></section>
-
-<!-- what makes it different -->
-<section class="band band--alt"><div class="container">
-  <div class="head"><h2>What makes Wren Harbor different</h2></div>
-  <div class="six">
-    <div><h3>You’re in the story</h3><p>Every letter is written to you by name and remembers where you live. You aren’t reading someone else’s mail; the town is writing to you.</p></div>
-    <div><h3>A mystery you can solve</h3><p>Clues hide in the letters. With Letter 11 you send in your answer, and Letter 12 tells you the truth.</p></div>
-    <div><h3>The Keeper’s Box</h3><p>A code on each letter opens a hidden page with something extra: a tide table, a newspaper clipping, a page from Clementine’s journal.</p></div>
-    <div><h3>A season with an ending</h3><p>Six months, twelve letters, then the case is closed. The season never auto-renews; start Season 2 only if you want to.</p></div>
-    <div><h3>Something to look forward to</h3><p>A letter every two weeks that you’ll want to open with a cup of tea, and a reason to check the mailbox again.</p></div>
-    <div><h3>Gentle, warm, and kind</h3><p>A cozy mystery: no gore, a town worth caring about, a cat named Admiral, and an ending that leaves you smiling.</p></div>
-  </div>
-</div></section>
-
-<!-- 3 · the beam -->
-<section class="scene" id="scene" tabindex="0" aria-label="Night harbor. Move your mouse or finger, or use the left and right arrow keys, to steer the lighthouse beam and find five clues.">
-  <div class="stars"></div>
-  <div class="sea"></div>
-  <div class="rock"></div>
-  <div class="tower" id="tower" aria-hidden="true">
-    <svg viewBox="0 0 60 300" preserveAspectRatio="none"><path class="t-body" d="M14 300 L20 70 H40 L46 300Z"/><path class="t-band" d="M15.5 240 H44.5 L45.2 262 H14.8Z M17.3 170 H42.7 L43.4 192 H16.6Z M19 105 H41 L41.6 125 H18.4Z"/><rect class="t-dark" x="14" y="62" width="32" height="8"/><rect class="t-lamp" x="19" y="34" width="22" height="28"/><path class="t-dark" d="M15 34 L30 14 L45 34Z"/><rect class="t-dark" x="29" y="4" width="2" height="12"/></svg>
-  </div>
-  <div class="beam" aria-hidden="true"></div>
-  <div class="lit" id="lit" aria-hidden="true">
-    <p class="clue">The door only latches from the outside.<small>Letter 1, Hattie Pell</small></p>
-    <p class="clue">Her coat was dry.<small>The Keeper’s Box</small></p>
-    <p class="clue">High water at 6:52 a.m.<small>Wren Harbor tides, October 14, 1958</small></p>
-    <p class="clue">The lamp was lit last Tuesday.<small>Dark since the wreck of 1951</small></p>
-    <p class="clue">Not to be opened until <span data-n>Margaret</span> says so.<small>Clementine’s parcel</small></p>
-  </div>
-  <ul class="vh"><li>The door only latches from the outside (Letter 1, Hattie Pell)</li><li>Her coat was dry (the Keeper’s Box)</li><li>High water at 6:52 a.m. (Wren Harbor tides, October 14, 1958)</li><li>The lamp was lit last Tuesday (dark since the wreck of 1951)</li><li>Not to be opened until she says so (Clementine’s parcel)</li></ul>
-  <div class="scene-copy"><h2>Find what Hattie found</h2><p>Five clues are hiding on the point. Steer the beam to light them.</p></div>
-  <div class="panel">
-    <p class="count" aria-live="polite"><span id="n">0</span> of 5 clues found<small>Mouse, finger or arrow keys</small></p>
-    <p class="done" id="done" aria-live="polite">That’s what Hattie Pell noticed too. Clues like these hide in every letter, and you name the culprit with Letter 11.</p>
-  </div>
-</section>
-
-<!-- keeper's box -->
-<section class="band"><div class="container box">
-  <div class="copy">
-    <h2>Inside the Keeper’s Box</h2>
-    <p>Scan the code on Silas Crane’s letter and you’ll find this: the tide table for the morning Clementine was found. Silas says he was out hauling traps. The doctor says she fell at dawn.</p>
-    <p>Look at when the water covered the rocks. Then remember her coat was dry.</p>
-    <p class="note">Part of the fictional story.</p>
-  </div>
-  <div class="tide"><h3>Wren Harbor tides, October 14, 1958</h3><p class="note">Water over the rocks below Gannet Point light</p><svg id="tidesvg" viewBox="0 0 520 220" role="img" aria-label="Tide curve: low water 12:40 a.m., high water 6:52 a.m.; rocks under water from about 5 to 9 a.m."></svg></div>
-</div></section>
-
-<!-- open the envelope -->
-<section class="band band--alt"><div class="container contents">
-  <div class="spread" aria-hidden="true">
-    <div class="slip slip--letter"><h3>Wren Harbor Post Office</h3><p>Dear Margaret, the morning they found your great-aunt Clementine…</p><small>Letter 1</small></div>
-    <div class="slip slip--love"><h3>My dearest Clem,</h3><i class="ruled"></i><small>June 1932</small></div>
-    <div class="slip slip--paper"><h3>Wren Harbor Gazette</h3><p>Schooner lost on Gannet rocks.</p></div>
-    <div class="slip slip--wire"><h3>Western Union</h3><p>Arriving Thursday. Stop.</p></div>
-  </div>
-  <div class="copy">
-    <h2>Open the envelope</h2>
-    <p>No two envelopes are alike. Alongside each letter you might find a love letter from 1932, a clipping from the town paper, a tide table, a recipe card or a postcard from the Point.</p>
-    <p>Clementine’s parcel holds the letters Walter wrote her across nineteen years. They’re a love story of their own, and they hide clues.</p>
-    <p class="note">Illustration. Real photos of the printed letters come once the first test mailing arrives.</p>
-  </div>
-</div></section>
-
-<!-- how it arrives -->
-<section class="band"><div class="container">
-  <div class="head"><h2>How it arrives</h2></div>
-  <div class="three">
-    <div><h3>Every two weeks</h3><p>A printed letter in a real envelope, mailed first class to your door.</p></div>
-    <div><h3>Scan for more</h3><p>The code on each letter opens its Keeper’s Box page with an extra clue.</p></div>
-    <div><h3>Name the culprit</h3><p>Send your answer with Letter 11. Letter 12 reveals what really happened.</p></div>
-  </div>
-</div></section>
-
-<!-- season -->
-<section class="band band--alt"><div class="container season-grid">
-  <div>
-    <div class="head"><h2>Season 1: The Keeper’s Light</h2><p>Two letters a month from the people of Wren Harbor. No spoilers below.</p></div>
-    <div class="season">
-      <div><b>Letter 1</b><span>Hattie Pell, the postmistress, writes with the news</span></div>
-      <div><b>Letter 2</b><span>A letter Clementine left “in case anything happens”</span></div>
-      <div><b>Letter 3</b><span>Silas Crane, the harbormaster, makes you an offer</span></div>
-      <div><b>Letter 4</b><span>Ada Thorne remembers the storm of 1951</span></div>
-      <div><b>Letter 5</b><span>Hattie hears where Silas really was</span></div>
-      <div><b>Letter 6</b><span>The new schoolteacher has a confession</span></div>
-      <div><b>Letter 7</b><span>Hattie opens the parcel at your request</span></div>
-      <div><b>Letter 8</b><span>Pages from Clementine’s journal</span></div>
-      <div><b>Letter 9</b><span>Dr. Kettering urges you not to come</span></div>
-      <div><b>Letter 10</b><span>A storm, the lamp, and someone missing</span></div>
-      <div class="key"><b>Letter 11</b><span>Ada asks what you think happened. Send your answer.</span></div>
-      <div class="key"><b>Letter 12</b><span>The truth, and goodbye for now</span></div>
-    </div>
-  </div>
-  <div class="rack">
-    <div class="rack-crop" id="rackCrop"><iframe id="rackFrame" tabindex="-1" src="./hairline-season.html?theme=dark" title="Twelve envelopes in a letter rack, one for each letter of Season 1. Point at one to lift it." loading="lazy"></iframe></div>
-    <p class="note">The whole season in one rack. Point at an envelope to lift it out.</p>
-  </div>
-</div></section>
-
-<!-- email -->
-<section class="band"><div class="container mail">
-  <h2>Get $5 off your first season</h2>
-  <p>Join the Wren Harbor mailing list for $5 off, a printable map of the town, and a reminder two weeks before Mother’s Day.</p>
-  <form id="em" novalidate><div class="field"><label for="emv">Email address</label><input id="emv" type="email" required autocomplete="email" placeholder=" " aria-describedby="emerr"></div><button class="btn" type="submit">Send my $5 off</button><p class="err" id="emerr" hidden>Please check your email address.</p></form>
-  <p class="ok" id="emok" aria-live="polite"></p>
-</div></section>
-
-<!-- start -->
-<section class="band band--alt" id="start"><div class="container buy">
-  <div>
-    <h2>Start the season</h2>
-    <form id="buy">
-      <div class="plans">
-        <label class="plan"><input type="radio" name="p" value="m"><span><b>$9.99 a month</b><small>Two letters a month, about $5 each. Cancel anytime.</small></span></label>
-        <label class="plan"><input type="radio" name="p" value="s" checked><span><b>$54 for the season gift</b><small>All 12 letters, paid once. That’s $9 a month.</small></span></label>
-      </div>
-      <div class="field"><label for="gift">Is it a gift?</label><select id="gift"><option>No, it’s for me</option><option>Yes, start on a date I choose</option></select></div>
-      <div class="field" id="giftnote" hidden><label for="msg">Gift note, printed on the first page</label><textarea id="msg" rows="3" maxlength="240" placeholder="Happy birthday, Mom. I thought you'd love a mystery."></textarea></div>
-      <div><button class="btn" type="submit">Continue to checkout</button><p class="ok" id="ok" aria-live="polite"></p></div>
-    </form>
-    <p class="note" style="margin-top:var(--space-md)">30-day guarantee: if the first letter isn’t for you, we’ll refund you. The season gift never auto-renews.</p>
-    <p class="note">Draft site. Prices are proposals; checkout isn’t connected. US addresses only at first.</p>
-  </div>
-  <div class="gift"><h2>Give it as a gift</h2><p>Pick the date the first letter should arrive, like a birthday or Mother’s Day, and add a short note. It’s printed as the opening page of Letter 1, so the story starts with your words.</p><p class="note">Gift buyers get an email with a printable card to hand over on the day.</p></div>
-</div></section>
-
-<!-- more stories -->
-<section class="band"><div class="container">
-  <div class="head"><h2>More stories coming</h2><p>Season 1 is a mystery. Tell us what you’d like next and we’ll write to you when it opens.</p></div>
-  <div class="soon">
-    <div><h3>The Cartographer’s Daughter</h3><p>1912. A mapmaker’s daughter writes from an expedition that never came home.</p><button class="toggle" type="button" aria-pressed="false">Tell me when it opens</button></div>
-    <div><h3>Letters from the Willow Inn</h3><p>1947. A war bride runs a seaside inn and writes about the guest who stays too long.</p><button class="toggle" type="button" aria-pressed="false">Tell me when it opens</button></div>
-    <div><h3>The Last Train to Ashby</h3><p>1923. A railway telegraph clerk and messages that arrive before they are sent.</p><button class="toggle" type="button" aria-pressed="false">Tell me when it opens</button></div>
-  </div>
-</div></section>
-
-<!-- faq -->
-<section class="band band--alt"><div class="container faq">
-  <div class="head"><h2>Questions</h2></div>
-  <details><summary>Who writes the letters?</summary><p>Our small studio drafts each season with AI help, and every letter is read and edited by a person before it is printed.</p></details>
-  <details><summary>How are they sent?</summary><p>Each letter is printed and mailed first class in an envelope, about every two weeks.</p></details>
-  <details><summary>Can I cancel?</summary><p>Yes. Monthly plans can be cancelled anytime from your account. You keep the letters you’ve received.</p></details>
-  <details><summary>Is Wren Harbor real?</summary><p>No. The town, its people and the 1951 wreck are fiction, set on a real-feeling Maine coast.</p></details>
-  <details><summary>Who is it for?</summary><p>Readers who love cozy mysteries, and anyone looking for a gift that keeps arriving. Suitable for ages 12 and up.</p></details>
-  <details><summary>What do I do with the code on each letter?</summary><p>Scan it with your phone camera to open that letter’s Keeper’s Box page. No app or login needed.</p></details>
-</div></section>
-</main>
-
-<footer><div class="container"><span class="wordmark">Wren Harbor Letters</span><p>A draft by JETQUIP LLC. Wren Harbor and its people are fictional.</p></div></footer>
-
-<script type="module" src="./js/lighthouse.js"></script>
-<script src="./js/main.js"></script>
+<script type="module" src="quiz.js"></script>
 </body>
 </html>
